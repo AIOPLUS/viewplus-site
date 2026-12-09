@@ -175,8 +175,6 @@
 
 14.1 Opdrachtgever mag rechten uit de Overeenkomst niet overdragen zonder schriftelijke toestemming van View Plus.
 
-14.2 View Plus mag rechten en verplichtingen overdragen aan een onderneming binnen AIO Plus.
-
 ## Artikel 15 – Toepasselijk recht
 
 15.1 Op de Overeenkomst is uitsluitend Nederlands recht van toepassing.

@@ -55,7 +55,7 @@ Na een nieuw custom domain kan het HTTPS-certificaat een tijd duren; een nieuwe 
 
 | # | Wat | Wie |
 |---|---|---|
-| 5.1 | Zet in `reviewplus-site/src/data/labels.json` bij View Plus `status: "live"`; de URL `https://www.viewplus.io` staat er al. Deploy daarna eerst reviewplus-site, dan de review plus shop, viewplus-site en viewplus-shop, zodat alle wisselaars View Plus klikbaar maken. | C |
+| 5.1 | ~~View Plus live zetten in de labelwisselaar~~ (gedaan 26-09; de labelwisselaar van AIO Plus is op 09-12-2026 weggehaald). | C |
 | 5.2 | Google Search Console: voeg `viewplus.io` toe (domeinverificatie via een TXT-record bij GoDaddy) en dien deze sitemaps in:<br>- `https://www.viewplus.io/sitemap-index.xml`<br>- `https://shop.viewplus.io/sitemap-index.xml` | J |
 | 5.3 | Optioneel: een Umami-ID per site (`PUBLIC_ANALYTICS_PROVIDER=umami` en `PUBLIC_UMAMI_WEBSITE_ID`). | J maakt aan, C zet erin |
 
@@ -64,5 +64,4 @@ Na een nieuw custom domain kan het HTTPS-certificaat een tijd duren; een nieuwe 
 - **Adressen:** `https://viewplus.io` stuurt door naar `https://www.viewplus.io`, en beide werken met HTTPS.
 - **robots.txt:** op www en shop staat `Allow: /` met een sitemap-regel.
 - **Links tussen site en shop:** Shop-knop, menu van de shop en Log in.
-- **Labelwisselaar:** View Plus is klikbaar op reviewplus.io en in de Review Plus-shop.
 - **Lighthouse:** 100 voor toegankelijkheid en SEO op home, `/plans` en de shop-homepage.

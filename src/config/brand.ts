@@ -35,7 +35,6 @@ export const brand = {
 
 /**
  * Zusterlabel voor de promotieband (LabelBand) en llms.txt, met eigen teksten.
- * De labelwisselaar van AIO Plus gebruikt de centrale lijst: zie src/lib/labels.ts.
  */
 export const labels = [
   { id: 'reviewplus', naam: ['Review', 'Plus'], url: 'https://www.reviewplus.io', kleur: 'var(--color-label-reviewplus)', wat: 'Reviews', slogan: 'Meer en betere Google-reviews, automatisch.' },
