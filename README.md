@@ -6,7 +6,6 @@ De site van View Plus: social media management, fotografie en content voor lokal
 
 - **Zelfde opbouw**: componenten, lettertype (Poppins), radius, schaduwen en URL's (`/features`, `/plans`, `/about`, `/contact`, `/articles`, `/jobs`) zijn gelijk aan reviewplus.io.
 - **Eigen branding**: alleen de merkkleur (`src/styles/tokens.css`), het logo en de inhoud verschillen. Review Plus is blauw, View Plus paars.
-- **Labelschakelaar**: bovenaan elke pagina (`src/components/layout/LabelSwitch.astro`). Je springt naar dezelfde pagina bij het andere label als die bestaat (`gedeeldePaden` in `src/config/brand.ts`), anders naar de homepage. Houd `labels` en `gedeeldePaden` gelijk in beide repo's.
 - **Band naar het zusterlabel**: `src/components/sections/LabelBand.astro`, in de kleur van het andere label.
 
 ## Pagina's
@@ -41,7 +40,7 @@ De site van View Plus: social media management, fotografie en content voor lokal
 
 ## Formulieren
 
-Contact, nieuwsbrief en sollicitaties sturen JSON met `merk: "viewplus"` naar `PUBLIC_LEAD_WEBHOOK_URL`. Zolang die leeg is, verwijst het formulier naar het e-mailadres uit `brand.ts`. Make-route 10 (contact en nieuwsbrief) bestaat; de variabele is nog niet gezet (zie de hub `AIOPLUS/claude`, `docs/OPEN-PUNTEN.md`).
+Contact, nieuwsbrief en sollicitaties sturen JSON met `merk: "viewplus"` naar `PUBLIC_LEAD_WEBHOOK_URL`. Zolang die leeg is, verwijst het formulier naar het e-mailadres uit `brand.ts`. Make-route 10 (contact en nieuwsbrief) bestaat; de variabele is nog niet gezet (zie `docs/OPEN-PUNTEN.md` in de repo `AIOPLUS/viewplus`).
 
 ## Lokaal
 
@@ -73,11 +72,10 @@ Volledige checklist voor site én shop: [docs/LIVEGANG.md](docs/LIVEGANG.md).
 4. DNS bij GoDaddy: A-records van `viewplus.io` (@) naar 185.199.108.153, .109.153, .110.153, .111.153 en `www` als CNAME naar `aioplus.github.io`.
 5. Controleer dat support@viewplus.io mail ontvangt.
 6. Cloudflare Turnstile: `www.viewplus.io` en `viewplus.io` als hostname toevoegen.
-7. In `reviewplus-site/src/data/labels.json`: View Plus op `status: "live"` zetten en de sites opnieuw deployen (labelwisselaar).
 
 ## Beelden
 
-- **Merk**: favicon, `logo-icon.svg`, `logo-512.png`, `apple-touch-icon.png` en `og/home.png` zijn gemaakt uit het beeldmerk in de hub (`AIOPLUS/claude`, map `merk/viewplus/`) (beeldmerk paars #7A01B0, woordmerk zwart).
+- **Merk**: favicon, `logo-icon.svg`, `logo-512.png`, `apple-touch-icon.png` en `og/home.png` zijn gemaakt uit het beeldmerk in de repo `AIOPLUS/viewplus` (map `merk/`) (beeldmerk paars #7A01B0, woordmerk zwart).
 - **Achtergronden** (`bento-bg-*`, `cta-bg`, `hero-kaart-bg`, `pagina-hero-bg`, `uitkomst-bg`): de blauwe versies van reviewplus.io, paars gekleurd.
 - **Foto's** (`foto-*.jpg`): tijdelijke voorbeeldfoto's. **Vervang ze door eigen werk** van klanten met toestemming; zet daarna `portfolio.voorbeeld` op `false`.
   - `foto-salon.jpg` komt van reviewplus.io (beeld van de oude Framer-site).

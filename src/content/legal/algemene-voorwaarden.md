@@ -6,7 +6,7 @@ ingangsdatum: "26 september 2026"
 
 ## Artikel 1 – Definities
 
-1.1 **View Plus**: de onderneming die onder de naam View Plus diensten verleent op het gebied van social media management, fotografie en contentcreatie, en deze Algemene Voorwaarden hanteert. View Plus is een label van AIO Plus.
+1.1 **View Plus**: de onderneming die onder de naam View Plus diensten verleent op het gebied van social media management, fotografie en contentcreatie, en deze Algemene Voorwaarden hanteert.
 
 1.2 **Opdrachtgever**: de natuurlijke persoon handelend in de uitoefening van beroep of bedrijf, of de rechtspersoon, die met View Plus een Overeenkomst aangaat.
 
@@ -154,8 +154,6 @@ ingangsdatum: "26 september 2026"
 ## Artikel 14 – Overdracht
 
 14.1 Opdrachtgever mag rechten uit de Overeenkomst niet overdragen zonder schriftelijke toestemming van View Plus.
-
-14.2 View Plus mag rechten en verplichtingen overdragen aan een onderneming binnen AIO Plus.
 
 ## Artikel 15 – Toepasselijk recht
 
