@@ -14,7 +14,7 @@ Deze privacyverklaring beschrijft hoe View Plus persoonsgegevens verwerkt in het
 - websitebezoek;
 - communicatie met klanten en relaties.
 
-## 2. Verwerkingsverantwoordelijke
+## 2. Verwerkings&shy;verantwoordelijke
 
 View Plus is verwerkingsverantwoordelijke voor de verwerking van persoonsgegevens voor zover het gaat om:
 
